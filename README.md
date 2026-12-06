@@ -7,6 +7,10 @@ I am currently learning C#. My earlier C++ and object-oriented programming work 
 ## Repository layout
 
 ```text
+.gitignore
+FirstProject.slnx
+FirstProject.csproj
+Program.cs
 Exercises/
 ├── Arrays/
 ├── Assessments/
