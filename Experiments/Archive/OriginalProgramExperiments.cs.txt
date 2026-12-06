@@ -1,0 +1,161 @@
+using System.Collections;
+
+namespace FirstProject
+{
+
+   
+    internal class Program
+    {
+        //static void Main(string[] args)
+        //{
+        //    cdrug();
+        //    cDrug();
+        //    string? sEemptyDiscount = null;
+
+        //    int nSafeDiscount = Convert.ToInt32(sEemptyDiscount);
+        //    //int nCrashedDiscount = int.Parse(sEemptyDiscount);
+        //    Console.WriteLine("Enter Box Count :");
+        //    string sInput = Console.ReadLine();
+
+        //    int.TryParse(sInput, out int nBoxes);
+        //    Console.WriteLine($"Boxes recorded : {nBoxes}");
+            
+        //    int standerdCounter = 500007550;
+
+        //    long globalTransactionId = 1234569009999990987l;
+
+        //    Console.WriteLine(standerdCounter);
+        //    Console.WriteLine(globalTransactionId);
+
+        //    double score = 0.1;
+        //    double score2 = 0.2;
+        //    Console.WriteLine(score+score2);
+
+
+
+        //    double itemA = 0.1;
+        //    double itemB = 0.2;
+        //    Console.WriteLine(itemA + itemB);
+
+
+        //    decimal itema = 0.1m;
+        //    decimal itemb = 0.2m;
+        //    Console.WriteLine(itema + itemb);
+
+
+        //    double accountCreaddet = 55.67;
+        //    int wholeDollar = (int) accountCreaddet;
+
+        //    Console.WriteLine(wholeDollar);
+        //    Console.WriteLine(accountCreaddet);
+
+
+
+        //    string myNumber = "00000000000";
+        //    int parsedNumber = int.Parse(myNumber);
+
+        //    Console.WriteLine(parsedNumber);
+
+
+        //    var s1 = "hello";
+        //    var s2 = "hello";
+
+        //    var s3 = s1 == s2;
+        //    Console.WriteLine(s3);
+
+
+        //    cDrugInfo();
+
+
+        //}
+
+        //static void cPharmacistInfo()
+        //{
+        //    string sPharmacistName = "Elshenawy Adel";
+        //    int? nPrescriptionNumber = null;
+
+        //}
+
+        //static void cDrugInfo()
+        //{
+        //    decimal mDrugPrice = 240.50m;
+        //    double dFridgeTemp = 4.5;
+        //    bool bNeedFridge = true;
+        //    int nQuantity = 3;
+        //    decimal mDeliveryFee = 15.50m;
+        //    decimal mFinalTotal = (mDrugPrice * nQuantity) + mDeliveryFee;
+        //    Console.WriteLine($" Boxes Is : { nQuantity} |  Total Bill Is : {mFinalTotal}" );
+        //    try
+        //    {
+
+        //    decimal m_DrugPrice = decimal.Parse(Console.ReadLine());
+        //    }
+
+        //    catch
+        //    {
+                 
+        //    }
+
+        //    //string? sEemptyDiscount = null;
+
+        //    //int nSafeDiscount = Convert.ToInt32(Console.ReadLine(sEemptyDiscount));
+        //    //int nCrashedDiscount = int.Parse(Console.ReadLine(sEemptyDiscount));
+        //}
+
+        //static void cDrug()
+        //{
+        //    object oBoxCount = 20;
+        //    int nNewCount = (int) oBoxCount + 5;
+        //    Console.WriteLine(nNewCount);
+
+        //    oBoxCount = " Out Of Stock! ";
+
+        //    Console.WriteLine(oBoxCount);
+        //}
+
+        //static void cdrug()
+        //{
+        //    int nPatientAage = 12;
+        //    bool bCanTakeDrug = nPatientAage >= 16;
+        //    Console.WriteLine(bCanTakeDrug);
+        //}
+
+        static void Main(string [] args)
+        {
+            //cDrugTry();
+            short i = 20;
+            short r = 400;
+            int a;
+
+            a = i * r;
+            Console.WriteLine(a);
+
+        }
+
+        /*static void cDrugTry()
+        {
+            try
+            {
+
+            Console.WriteLine(" Please Enter Medicine Price : ");
+            decimal mDrugPrice = decimal.Parse(Console.ReadLine());
+
+            Console.WriteLine($" Price Saved Successfully : {mDrugPrice}"); 
+            }
+
+            catch (Exception ex)
+            {
+                Console.WriteLine(" Warning: Please enter number only!");
+                Console.WriteLine($"System Error Details : {ex.Message}");
+                
+            }
+        }
+        */
+        
+
+    }
+
+
+}
+
+
