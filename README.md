@@ -1,47 +1,70 @@
 # C# Practice
 
-A learning archive for my C# study: short exercises, programming fundamentals, and pharmacy-themed console practice.
+A structured learning archive for my C# journey toward becoming a .NET Backend Developer. This repository contains topic-based exercises, assessments, experiments, and practical console projects.
 
-I am currently learning C#. My earlier C++ and object-oriented programming work gives me a foundation, while this repository records concepts I practice as I progress.
+I am currently learning C# fundamentals. The examples are intentionally kept close to the concepts I have studied so far, with pharmacy-related scenarios used to practice real-world problem solving.
 
-## Repository layout
+## Repository structure
 
 ```text
-.gitignore
-FirstProject.slnx
-FirstProject.csproj
-Program.cs
-Exercises/
-├── Arrays/
-├── Assessments/
-├── Basics/
-├── Conditionals/
-└── Loops/
-Experiments/
-├── 01-Basics/
-├── 02-InputAndExceptions/
-├── 03-Operators/
-├── 04-Pharmacy/
-└── Archive/
+CSharp-Practice/
+├── Exercises/
+│   ├── Arrays/
+│   ├── Assessments/
+│   ├── Basics/
+│   ├── Conditionals/
+│   └── Loops/
+├── Experiments/
+│   ├── 01-Basics/
+│   ├── 02-InputAndExceptions/
+│   ├── 03-Operators/
+│   ├── 04-Pharmacy/
+│   └── Archive/
+├── Projects/
+│   └── PharmacyInventoryManagement/
+├── FirstProject.csproj
+├── FirstProject.slnx
+├── Program.cs
+└── README.md
 ```
 
-- **Exercises** contains named practice problems and small console exercises.
-- **Experiments** contains short topic snippets and earlier commented practice notes.
-- `Program.cs` is the console entry point. It currently selects the exercise being worked on.
+## Featured project: Pharmacy Inventory Management System
 
-## Open and run
+A menu-driven console application for practicing product registration, input validation, arrays, loops, searching, calculations, and inventory updates.
 
-Open `FirstProject.slnx` in Visual Studio with the .NET SDK installed. The project targets .NET 10. To try a different exercise, select its `Run()` method from `Program.cs` when that exercise has an entry method.
+Current features:
+- Register product names, prices, and stock quantities.
+- Validate user input and reject invalid values.
+- Display all products and display them in reverse order.
+- Search for products by name.
+- Calculate total inventory value and total stock quantity.
+- Find the highest-priced and lowest-priced products.
+- Identify products with low stock.
+- Update a product's stock quantity.
+- Handle repeated searches and stock updates.
 
-Some exercises are still in progress, and not every method is connected to the entry point yet. This repository is a study log, not a finished application.
+The project is built with beginner-level C# concepts such as arrays, `for` and `while` loops, `if` statements, `switch`, `TryParse`, and basic string comparison. It is a learning project, not a production inventory system.
+
+See [the project README](Projects/PharmacyInventoryManagement/README.md) for its details.
 
 ## Topics practiced
 
-- Variables, types, conversions, and arithmetic
-- Conditions, switch statements, loops, and arrays
-- Console input and basic validation
-- Small pharmacy-themed examples and assessment exercises
+- Variables, data types, and conversions
+- Arithmetic and operators
+- Conditional statements and switch
+- Loops
+- Arrays and basic searching
+- Console input and validation
+- Practical pharmacy-themed problem solving
 
-## Keeping the archive tidy
+## Run the project
 
-Generated Visual Studio folders such as `.vs/`, `bin/`, and `obj/` are excluded with `.gitignore`. New exercises are grouped by the topic being studied; completed projects can be documented separately when they grow beyond practice examples.
+1. Install the .NET SDK and open `FirstProject.slnx` in Visual Studio.
+2. Choose the exercise or project entry point in `Program.cs`.
+3. Build and run the project.
+
+Generated folders such as `.vs/`, `bin/`, and `obj/` are excluded through `.gitignore`.
+
+## Learning approach
+
+This repository is an evolving record of my learning. Exercises are grouped by topic, while larger practical projects are kept under `Projects/`. New concepts and improvements will be added as I progress through C# and .NET.
