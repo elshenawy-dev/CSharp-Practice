@@ -13,7 +13,8 @@ CSharp-Practice/
 │   ├── Assessments/
 │   ├── Basics/
 │   ├── Conditionals/
-│   └── Loops/
+│   ├── Loops/
+│   └── Methods/
 ├── Experiments/
 │   ├── 01-Basics/
 │   ├── 02-InputAndExceptions/
@@ -53,6 +54,7 @@ See [the project README](Projects/PharmacyInventoryManagement/README.md) for its
 - Arithmetic and operators
 - Conditional statements and switch
 - Loops
+- Methods: declarations, parameters, return values, overloading, named and optional arguments, and parameter modifiers (`ref`, `out`, `in`, `params`)
 - Arrays and basic searching
 - Console input and validation
 - Practical pharmacy-themed problem solving
